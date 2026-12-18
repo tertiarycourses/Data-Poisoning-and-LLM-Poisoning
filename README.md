@@ -13,10 +13,10 @@ Poisoning is a *training-time* attack, so this lab is a **deterministic simulati
 
 ## Running
 
-Pure static HTML/CSS/ES modules — no build step. Serve the folder over HTTP (ES modules don't load from `file://`):
+Pure static HTML/CSS/ES modules — no build step. The site lives in [`site/`](site/) and is deployed to GitHub Pages by [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). To run locally, serve `site/` over HTTP (ES modules don't load from `file://`):
 
 ```
-python -m http.server 8000
+cd site && python -m http.server 8000
 ```
 
 then open <http://localhost:8000/>.
